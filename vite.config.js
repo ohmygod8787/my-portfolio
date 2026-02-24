@@ -9,7 +9,7 @@ export default defineConfig({
       '@': '/src',
     },
   },
-  base: '/my-porfolio/',
+  base: '/',
   plugins: [
     vue(),
     Components({
