@@ -61,7 +61,7 @@
         <div class="flex flex-col justify-center">
           <p>
             Email:
-            <a href="javascript:;" class="text-blue-600 hover:underline">doublewei0724@gmail.com</a>
+            <a href="javascript:;" class="text-blue-600 hover:underline">xxxxxx@gmail.com</a>
           </p>
           <p>
             WhatsApp:

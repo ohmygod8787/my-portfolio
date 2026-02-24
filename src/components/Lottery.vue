@@ -29,7 +29,7 @@
 
     <van-popup v-model:show="showDropdown" position="top">
       <van-cell title="比赛规则" @click="openDialog('rules')" />
-      <van-cell title="开放API" @click="openDialog('api')" />
+      <!-- <van-cell title="开放API" @click="openDialog('api')" /> -->
     </van-popup>
 
     <van-dialog v-model:show="showDialog" :title="dialogTitle" class="custom-dialog">
